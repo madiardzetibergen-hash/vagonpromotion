@@ -9,10 +9,13 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@types/three": "^0.187.0",
     "@vercel/analytics": "^2.0.1",
+    "gsap": "^3.15.1",
     "next": "latest",
     "react": "latest",
-    "react-dom": "latest"
+    "react-dom": "latest",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@types/node": "latest",
